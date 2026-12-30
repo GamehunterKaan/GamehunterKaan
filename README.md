@@ -4,7 +4,7 @@
   <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/hero-mobile-still.webp">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.webp">
-  <img src="assets/hero.webp" width="100%" alt="Kaan Gültekin. Came in with the horse. Now I build the gate. A lone figure faces a giant wooden horse in front of an open city gate at night, teal light leaking through its planks.">
+  <img src="assets/hero.webp" width="100%" alt="Kaan Gültekin. Came in with the horse. Now I build the gate. At night, a hooded figure faces a giant wooden horse in an open city gate. Teal light glows between its planks, and a hatch opens to show someone hiding inside.">
 </picture>
 </a>
 </p>
