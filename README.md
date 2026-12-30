@@ -1,9 +1,13 @@
-<a href="https://kaangultekin.net"><picture>
+<p>
+<a href="https://kaangultekin.net">
+<picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/hero-mobile-still.webp">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.webp">
   <img src="assets/hero.webp" width="100%" alt="Kaan Gültekin. Came in with the horse. Now I build the gate. A lone figure faces a giant wooden horse in front of an open city gate at night, teal light leaking through its planks.">
-</picture></a>
+</picture>
+</a>
+</p>
 
 I'm a software engineer and security researcher from Çanakkale, Türkiye, the same stretch of coast as Troy. I started on the offensive side, with CTFs and BadUSB experiments. Now I'm a founding engineer at [SolonGate](https://solongate.com), where every tool call an AI agent makes is checked against a policy before it runs.
 
