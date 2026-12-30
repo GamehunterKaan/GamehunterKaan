@@ -1,53 +1,59 @@
-# Hi, I'm Kaan Gultekin
+<a href="https://kaangultekin.net"><picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/hero-mobile-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.webp">
+  <img src="assets/hero.webp" width="100%" alt="Kaan Gültekin. Came in with the horse. Now I build the gate. A lone figure faces a giant wooden horse in front of an open city gate at night, teal light leaking through its planks.">
+</picture></a>
 
-**Software Engineer & Cybersecurity Researcher**
+I'm a software engineer and security researcher from Çanakkale, Türkiye, the same stretch of coast as Troy. I started on the offensive side, with CTFs and BadUSB experiments. Now I'm a founding engineer at [SolonGate](https://solongate.com), where every tool call an AI agent makes is checked against a policy before it runs.
 
-From full-stack tooling to offensive security: building reliable, usable security tools and finding real-world bugs.
+[Website](https://kaangultekin.net) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/kaan-gultekin/) &nbsp;&nbsp; [X](https://x.com/kaangultekin01) &nbsp;&nbsp; [Email](mailto:kaan@kaangultekin.net)
 
----
+## Things I've built
 
-## About Me
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/GamehunterKaan/AutoPWN-Suite"><img src="assets/autopwn-suite.webp" width="100%" alt="Vulnerability cards lock into a wall around the number 87: possible vulnerabilities in one Apache server"></a>
+      <h3><a href="https://github.com/GamehunterKaan/AutoPWN-Suite">AutoPWN Suite</a></h3>
+      <p>Scans hosts, networks and websites for known vulnerabilities, from the command line, a web dashboard or Python. 1,150+ stars and the OpenSSF Gold badge.</p>
+      <p><a href="https://kaangultekin.net/assets/videos/autopwn-suite-film.mp4">Watch the film</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/GamehunterKaan/PulseMap"><img src="assets/pulsemap.webp" width="100%" alt="PulseMap: hundreds of thousands of packets streaming out from one busy host"></a>
+      <h3><a href="https://github.com/GamehunterKaan/PulseMap">PulseMap</a></h3>
+      <p>A native Windows app for the first look at a packet capture: who talks to whom, when, how much, and what stands out. Works offline.</p>
+      <p><a href="https://kaangultekin.net/assets/videos/pulsemap-film.mp4">Watch the film</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://fundhunter.kaangultekin.net"><img src="assets/fundhunter.webp" width="100%" alt="FundHunter in metal letters above a city where every tower is an investment fund"></a>
+      <h3><a href="https://github.com/GamehunterKaan/fundhunter">FundHunter</a></h3>
+      <p>Every investment fund in Türkiye and what it actually holds: 2,000+ funds, refreshed daily, with no backend.</p>
+      <p><a href="https://fundhunter.kaangultekin.net">Open the app</a> or <a href="https://kaangultekin.net/assets/videos/fundhunter-film.mp4">watch the film</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://17hatsefer.kaangultekin.net"><img src="assets/17hatsefer.webp" width="100%" alt="17HatSefer: Çanakkale's bus lines glowing along the coast at night"></a>
+      <h3><a href="https://github.com/GamehunterKaan/canakkale-hat-sefer">17HatSefer</a></h3>
+      <p>The bus app my city didn't have: trip planning, timetables, live bus positions and arrival estimates for Çanakkale.</p>
+      <p><a href="https://17hatsefer.kaangultekin.net">Open the app</a> or <a href="https://kaangultekin.net/assets/videos/17hatsefer-film.mp4">watch the film</a></p>
+    </td>
+  </tr>
+</table>
 
-Cybersecurity researcher, software developer, and automation-focused engineer from Turkey. I create both offensive and defensive security tools as open-source projects, bridging offensive innovation with defensive application.
+Smaller things: [foreman](https://github.com/GamehunterKaan/foreman) runs one project across many Claude Code sessions, [developer-tags](https://github.com/GamehunterKaan/developer-tags) plays a producer tag with your name on every `git push`, [github-wrapped](https://github.com/GamehunterKaan/github-wrapped) turns your GitHub year into an image, and [CompanyEnum](https://github.com/GamehunterKaan/CompanyEnum) turns a company name into an OSINT report. The [BadUSB proofs of concept](https://kaangultekin.net/projects/badusb-pocs/) from 2022 are where it all started.
 
-- Ranked **#1 in Turkey** and **Top 11 globally** on [TryHackMe](https://tryhackme.com/p/TheKG)
-- Featured in [**Discord's Security Hall of Fame**](https://web.archive.org/web/20221107033704/https://discord.com/security) for responsible disclosure
-- **AutoPWN-Suite** featured in [Pentest Magazine](https://pentestmag.com/product/pentest-open-source-pentesting-toolkit/)
-- Currently researching post-exploitation, AV/EDR evasion, and AI integration in security automation
+## Open source at SolonGate
 
----
+- **[agent-security](https://github.com/solongate/agent-security)** sits between an AI coding agent and your machine, enforces tool-call policies, detects secrets and audits every action on the device.
+- **[solongate-audit](https://github.com/solongate/solongate-audit)** reads your local agent session logs and scores them against the OWASP Agentic Top 10.
+- **[psirtmap](https://github.com/solongate/psirtmap)** maps newly disclosed vulnerabilities to the product versions you have actually shipped.
 
-## Featured Projects
+## On the record
 
-| Project | Description | Stars |
-|---------|-------------|-------|
-| [AutoPWN-Suite](https://github.com/GamehunterKaan/AutoPWN-Suite) | Automated vulnerability scanning and exploitation framework | ![Stars](https://img.shields.io/github/stars/GamehunterKaan/AutoPWN-Suite?style=flat) |
-| [17HatSefer](https://github.com/GamehunterKaan/canakkale-hat-sefer) | A mobile-first progressive web app for Çanakkale's public bus network. | ![Stars](https://img.shields.io/github/stars/GamehunterKaan/canakkale-hat-sefer?style=flat) |
-| [PulseMap](https://github.com/GamehunterKaan/pulsemap) | Network Packet Visualizer | ![Stars](https://img.shields.io/github/stars/GamehunterKaan/pulsemap?style=flat) |
-| [BadUSB-Browser](https://github.com/GamehunterKaan/BadUSB-Browser) | Steal all browser credentials via BadUSB attack in 5 seconds | ![Stars](https://img.shields.io/github/stars/GamehunterKaan/BadUSB-Browser?style=flat) |
-| [CompanyEnum](https://github.com/GamehunterKaan/CompanyEnum) | OSINT sweep on a company name | ![Stars](https://img.shields.io/github/stars/GamehunterKaan/CompanyEnum?style=flat) |
-| [Plog](https://github.com/GamehunterKaan/Plog) | Lightweight Windows login password extraction tool | ![Stars](https://img.shields.io/github/stars/GamehunterKaan/Plog?style=flat) |
-| [BadUSB-Meterpreter](https://github.com/GamehunterKaan/BadUSB-Meterpreter) | Gain a Meterpreter shell via BadUSB in under 5 seconds | ![Stars](https://img.shields.io/github/stars/GamehunterKaan/BadUSB-Meterpreter?style=flat) |
-| [PowerShell-Network-Scanner](https://github.com/GamehunterKaan/PowerShell-Network-Scanner) | PowerShell-based local network host discovery | ![Stars](https://img.shields.io/github/stars/GamehunterKaan/PowerShell-Network-Scanner?style=flat) |
+- **[#1 in Türkiye on TryHackMe](https://x.com/kaangultekin01/status/1532744189762584579)**, and in the global top 11 of the monthly leaderboard, June 2022
+- **[Discord Security Hall of Fame](https://web.archive.org/web/20221107033704/https://discord.com/security)**, for a vulnerability I reported to them privately
+- **[PenTest Magazine](https://legacy.pentestmag.com/download/pentest-open-source-pentesting-toolkit/)**, where I wrote the AutoPWN Suite entry in the Open-Source Pentesting Toolkit issue
 
----
-
-## Tech Stack
-
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=flat&logo=powershell&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white)
-
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat&logo=githubactions&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=flat&logo=selenium&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-%2340B5A4.svg?style=flat&logo=Puppeteer&logoSize=auto&logoColor=black)
-
-![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=flat&logo=linux&logoColor=black) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=flat&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=flat&logo=Raspberry-Pi)
-
----
-
-## Connect
-
-[![Website](https://img.shields.io/badge/Website-lightgray?logo=circuitverse&logoColor=000000)](https://kaangultekin.net/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kaan-gultekin) [![Twitter](https://img.shields.io/badge/Twitter-black.svg?logo=X&logoColor=white)](https://x.com/kaangultekin01) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/kaan_gultekin0) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kaan@kaangultekin.net)
-
----
-
-## Support My Work
-
-[![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/gamehunterkaan)
+If something here saved you time, you can [support my work on Patreon](https://patreon.com/gamehunterkaan).
