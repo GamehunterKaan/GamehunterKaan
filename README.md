@@ -18,7 +18,7 @@ I'm a software engineer and security researcher from Çanakkale, Türkiye, the s
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/GamehunterKaan/AutoPWN-Suite"><img src="assets/autopwn-suite.webp" width="100%" alt="Vulnerability cards lock into a wall around the number 87: possible vulnerabilities in one Apache server"></a>
+      <a href="https://github.com/GamehunterKaan/AutoPWN-Suite"><img src="assets/autopwn-suite.webp" width="100%" alt="The AutoPWN Suite logo assembles out of a burst of particles, above the command pipx install autopwn-suite"></a>
       <h3><a href="https://github.com/GamehunterKaan/AutoPWN-Suite">AutoPWN Suite</a></h3>
       <p>Scans hosts, networks and websites for known vulnerabilities, from the command line, a web dashboard or Python. 1,150+ stars and the OpenSSF Gold badge.</p>
       <p><a href="https://kaangultekin.net/assets/videos/autopwn-suite-film.mp4">Watch the film</a></p>
@@ -60,4 +60,4 @@ Smaller things: [foreman](https://github.com/GamehunterKaan/foreman) runs one pr
 - **[Discord Security Hall of Fame](https://web.archive.org/web/20221107033704/https://discord.com/security)**, for a vulnerability I reported to them privately
 - **[PenTest Magazine](https://legacy.pentestmag.com/download/pentest-open-source-pentesting-toolkit/)**, where I wrote the AutoPWN Suite entry in the Open-Source Pentesting Toolkit issue
 
-If something here saved you time, you can [support my work on Patreon](https://patreon.com/gamehunterkaan).
+If something here saved you time, you can [sponsor me on GitHub](https://github.com/sponsors/GamehunterKaan).
