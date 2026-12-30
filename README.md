@@ -9,7 +9,7 @@
 </a>
 </p>
 
-I'm a software engineer and security researcher from Çanakkale, Türkiye, the same stretch of coast as Troy. I started on the offensive side, with CTFs and BadUSB experiments. Now I'm a founding engineer at [SolonGate](https://solongate.com), where every tool call an AI agent makes is checked against a policy before it runs.
+I'm a software engineer and security researcher from Çanakkale, Türkiye, the same stretch of coast as Troy. I started on the offensive side, with CTFs and BadUSB experiments. Now I'm a founding engineer at [SolonGate](https://solongate.org), where every tool call an AI agent makes is checked against a policy before it runs.
 
 [Website](https://kaangultekin.net) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/kaan-gultekin/) &nbsp;&nbsp; [X](https://x.com/kaangultekin01) &nbsp;&nbsp; [Email](mailto:kaan@kaangultekin.net)
 
